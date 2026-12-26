@@ -1,26 +1,43 @@
-# Customer Sales & Retention Analysis (Excel)
+# 📊 Customer Sales & Retention Analysis
 
-An Excel dashboard analysing 30 sales orders from 9 customers, 05 January to 25 March 2026.
+## 📌 Project Overview
+An Excel dashboard that analyses 30 sales orders from 9 customers between 05 January and 25 March 2026. It shows how sales vary by month, product, city and customer, and whether customers order again.
 
-![Dashboard](dashboard.png)
+## 🛠️ Tools Used
+- Microsoft Excel
+- SUMIFS, COUNTIFS, SUMPRODUCT
+- PivotTables
+- Charts and dashboard design
 
-## Key figures
+## 📈 Key Figures
 | Measure | Value |
 |---|---|
-| Total sales | ₹5,38,350 |
-| Total orders | 30 |
-| Total customers | 9 |
-| Average order value | ₹17,945 |
+| Total Sales | ₹5,38,350 |
+| Total Orders | 30 |
+| Total Customers | 9 |
+| Average Order Value | ₹17,945 |
 
-## Insights
-- Laptop is the top product with 64.8% of sales.
-- Chennai is the top city with 44.2% of sales.
-- Arun is the largest customer with 21.6% of sales.
-- February had the highest monthly sales (₹1,97,500).
-- All 9 customers placed more than one order in this period.
+## 🔍 Key Insights
+- **Product:** Laptop leads with 64.8% of sales, followed by Mobile with 30.1%.
+- **City:** Chennai is the top city with 44.2% of sales.
+- **Customer:** Arun is the largest customer with 21.6% of sales.
+- **Month:** February had the highest sales (₹1,97,500).
+- **Repeat buying:** All 9 customers placed more than one order in this period.
 
-## Tools used
-Microsoft Excel: SUMIFS, COUNTIFS, SUMPRODUCT, PivotTables, charts and dashboard design.
+## 🖼️ Dashboard
+![Dashboard](dashboard.png)
 
-## File
-`Customer_Sales_Retention_Professional_Final.xlsx`: the `Dashboard`, `Raw_Data` and `Dashboard_Data` sheets.
+## 📂 Files
+| File | Description |
+|---|---|
+| `Customer_Sales_Retention_Professional_Final.xlsx` | Data, calculations and dashboard |
+| `dashboard.png` | Dashboard preview |
+| `README.md` | Project details |
+
+## ▶️ How to Open
+1. Download the `.xlsx` file.
+2. Open it in Microsoft Excel.
+3. Go to the `Dashboard` sheet. The data is in `Raw_Data`.
+
+## 💡 Business Takeaway
+Laptop and Mobile together bring in about 95% of sales, so the business depends heavily on these two products. Promoting accessories and growing sales outside Chennai are areas worth exploring.
